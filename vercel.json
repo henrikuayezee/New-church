@@ -1,8 +1,9 @@
 {
-  "buildCommand": "npm run build",
-  "devCommand": "npm run dev",
-  "installCommand": "npm install",
   "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev", 
+  "installCommand": "npm install",
+  "outputDirectory": ".next",
   "functions": {
     "app/api/**/*.ts": {
       "maxDuration": 30
@@ -25,8 +26,5 @@
       "destination": "/dashboard",
       "statusCode": 302
     }
-  ],
-  "env": {
-    "NODE_ENV": "production"
-  }
+  ]
 }

@@ -1,0 +1,6 @@
+# Vercel ignore file
+/test-results
+/playwright-report
+/node_modules/.cache
+*.tsbuildinfo
+*.log

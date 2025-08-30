@@ -9,6 +9,7 @@
     "start": "next start",
     "deploy:vercel": "vercel --prod", 
     "deploy:check": "node scripts/deployment-check.js",
+    "verify:structure": "node scripts/verify-structure.js",
     "deploy:build": "next build && next start",
     "lint": "eslint",
     "test": "playwright test",
